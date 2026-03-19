@@ -1,0 +1,227 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;Grade 7 ELA Practice&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #f5f7fb;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: auto;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">h2 { color: #2c3e50; }</p>
+<p class="p2"><br></p>
+<p class="p1">.passage {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #eef3ff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: text;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.highlight { background: yellow; }</p>
+<p class="p2"><br></p>
+<p class="p1">.question {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 25px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.choice {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 5px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid #ccc;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.choice:hover {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #f0f0f0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.eliminated {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: line-through;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>opacity: 0.5;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.correct { background: #c8f7c5; }</p>
+<p class="p1">.incorrect { background: #f7c5c5; }</p>
+<p class="p2"><br></p>
+<p class="p1">button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 8px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #4a69bd;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.feedback {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">textarea {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 100px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.sticky {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>right: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #fff3a0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 200px;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;ELA Practice: Identity &amp; Technology&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="passage" id="passage"&gt;</p>
+<p class="p1">People have always needed ways to prove who they are. In the past, identification depended on simple methods like appearance or paper documents. Today, new systems use technology to recognize individuals based on physical or behavioral traits.</p>
+<p class="p2"><br></p>
+<p class="p1">One emerging method is biometric identification. This system uses features such as fingerprints, voice patterns, or facial structure to confirm identity. Because these traits are unique, they are difficult to copy or steal.</p>
+<p class="p2"><br></p>
+<p class="p1">However, no system is perfect. Even biometric tools can fail or raise concerns about privacy. Experts continue to improve these systems while balancing security and personal rights.</p>
+<p class="p2"><br></p>
+<p class="p1">As technology advances, the way we define identity continues to evolve.</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="highlightText()"&gt;Highlight Selected Text&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="question"&gt;</p>
+<p class="p1">&lt;h3&gt;1. What is the meaning of the word "emerging" as used in the passage?&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,1,false)"&gt;A. disappearing&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,1,true)"&gt;B. developing&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,1,false)"&gt;C. confusing&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,1,false)"&gt;D. outdated&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;button onclick="eliminateMode()"&gt;Toggle Eliminate Tool&lt;/button&gt;</p>
+<p class="p1">&lt;div id="feedback1" class="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="question"&gt;</p>
+<p class="p1">&lt;h3&gt;2. Why does the author include the third paragraph?&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,2,true)"&gt;A. To show that identification systems still have weaknesses&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,2,false)"&gt;B. To explain how biometrics are created&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,2,false)"&gt;C. To argue against using technology&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,2,false)"&gt;D. To describe historical identification methods&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="feedback2" class="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="question"&gt;</p>
+<p class="p1">&lt;h3&gt;3. Evidence-Based Question&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;&lt;b&gt;Part 1:&lt;/b&gt; What is the main claim of the passage?&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,3,false)"&gt;A. Old methods are better than new ones&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,3,true)"&gt;B. Identification methods are improving but not perfect&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,3,false)"&gt;C. Biometrics should replace all systems&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,3,false)"&gt;D. Privacy is no longer important&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;&lt;b&gt;Part 2:&lt;/b&gt; Which sentence best supports your answer?&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,4,true)"&gt;A. "However, no system is perfect."&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,4,false)"&gt;B. "People have always needed ways..."&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,4,false)"&gt;C. "One emerging method is biometric identification."&lt;/div&gt;</p>
+<p class="p1">&lt;div class="choice" onclick="selectAnswer(this,4,false)"&gt;D. "As technology advances..."&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="feedback3" class="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="question"&gt;</p>
+<p class="p1">&lt;h3&gt;4. Short Response (TDA Practice)&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;Explain how the author develops the idea that identity systems are changing. Use evidence.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;textarea id="essay"&gt;&lt;/textarea&gt;</p>
+<p class="p1">&lt;button onclick="checkEssay()"&gt;Submit&lt;/button&gt;</p>
+<p class="p1">&lt;div id="feedbackEssay" class="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="sticky"&gt;</p>
+<p class="p1">&lt;b&gt;Sticky Notes&lt;/b&gt;</p>
+<p class="p1">&lt;textarea placeholder="Write notes here..."&gt;&lt;/textarea&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">let eliminate = false;</p>
+<p class="p2"><br></p>
+<p class="p1">function highlightText() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let selection = window.getSelection();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!selection.rangeCount) return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let range = selection.getRangeAt(0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let span = document.createElement("span");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>span.className = "highlight";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>range.surroundContents(span);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function eliminateMode() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>eliminate = !eliminate;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>alert("Eliminate mode: " + (eliminate ? "ON" : "OFF"));</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function selectAnswer(el, q, correct) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (eliminate) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>el.classList.toggle("eliminated");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>let feedback = document.getElementById("feedback" + q);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (correct) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>el.classList.add("correct");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedback.innerHTML = "&lt;b&gt;Correct!&lt;/b&gt;&lt;br&gt;This answer matches the passage. Reteach: Look for context clues and author's purpose.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>el.classList.add("incorrect");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedback.innerHTML = "&lt;b&gt;Incorrect.&lt;/b&gt;&lt;br&gt;Reteach: Re-read the passage and eliminate answers that do not match the author's main idea.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function checkEssay() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let text = document.getElementById("essay").value;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let feedback = document.getElementById("feedbackEssay");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (text.length &gt; 50) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedback.innerHTML = "&lt;b&gt;Good start!&lt;/b&gt;&lt;br&gt;Reteach: Make sure you include specific evidence and explain HOW it supports your idea.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>feedback.innerHTML = "&lt;b&gt;Needs more detail.&lt;/b&gt;&lt;br&gt;Reteach: Add text evidence and explain your reasoning clearly.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
